@@ -1,0 +1,81 @@
+*{
+   margin: 0; 
+   padding: 0;
+   box-sizing: border-box;
+}
+
+.parent {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+.box{
+    background-color: #995DB5;
+    width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    display: flex;
+    border: 2px solid #000;
+    gap: 10px;
+    padding: 8px;
+}
+.item {
+    background-color: #F7941F;
+    width: 50px;
+    border-radius: 8px;
+    border: 3px solid #000;
+    height: 50px;
+}
+.box2{
+    flex-direction: column;
+}
+
+.box3 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.item6{
+    margin-top: -70px;
+}
+.box4 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+.box6 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end;  
+    
+}
+.box7 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.box8 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.box10 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+}
+.box11 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.box12 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
